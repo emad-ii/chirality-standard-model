@@ -182,3 +182,7 @@ ChatGPT and Grok receive a prefilled request. The other badges open the full rev
 [Cite the work](CITATION.cff) · [Permissions](LICENSE.md)
 
 Repository, computational verification, interactive website and video materials created with **GPT-6 Astra**.
+
+## Lean assumptions and checked scope
+
+The [verification guide](verification/README.md#trust-model) identifies two distinct kinds of trust. Deductive exports use only standard Lean axioms (`propext`, `Classical.choice`, and `Quot.sound`, or a subset). Named finite certificate calculations and the classification results derived from them also depend on Lean's compiled-evaluation trust axioms. The audit rejects project axioms and unfinished proofs in both cases. Ordinary definitions name or package the mathematical objects; their checked bodies are not extra axioms. The theorem signatures state the mathematical hypotheses.
